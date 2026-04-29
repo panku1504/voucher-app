@@ -1,0 +1,59 @@
+.voucher-container {
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+.voucher-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #7c7ccf;
+  padding: 10px;
+  color: white;
+}
+
+.btn {
+  padding: 6px 10px;
+  margin-right: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.red { background: red; color: white; }
+.orange { background: orange; color: white; }
+.save { background: #ff9800; }
+
+.meta-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.voucher-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.voucher-table th {
+  background: #7c7ccf;
+  color: white;
+}
+
+.voucher-table td, .voucher-table th {
+  border: 1px solid #ccc;
+  padding: 5px;
+}
+
+.totals {
+  margin-top: 10px;
+  display: flex;
+  gap: 20px;
+}
+
+.save-btn {
+  margin-top: 10px;
+  padding: 10px;
+  background: green;
+  color: white;
+}
